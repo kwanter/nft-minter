@@ -1,0 +1,14 @@
+# Deployed contract artifacts
+artifacts/
+cache/
+node_modules/
+
+# Environment
+.env
+
+# Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
